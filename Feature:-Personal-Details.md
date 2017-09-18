@@ -2,7 +2,7 @@
 
 **Features:** A form which allows the user to create, edit and remove a list of personal details for themselves and others.
 
-<img src="https://github.com/Ledicat/Tafe17S201/blob/gh-pages/images/screenshots/personalDetails.PNG" align="left" height="500" >
+<img src="https://github.com/Ledicat/Tafe17S201/blob/gh-pages/images/screenshots/personalDetails.PNG" align="left" width="500" >
 
 **How To Use:**
 
