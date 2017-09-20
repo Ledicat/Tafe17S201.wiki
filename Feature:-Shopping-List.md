@@ -1,5 +1,5 @@
 <div class="markdown-body">
-<p><strong>Feature Name:</strong> Shopping Cart</p>
+<p><strong>Feature Name:</strong> Shopping List</p>
 <p><strong>Features:</strong> A form which allows the user to add, edit and remove items from a shopping list.</p>
 <p><a href="https://github.com/Ledicat/Tafe17S201/blob/gh-pages/images/screenshots/shoppingList.PNG">
 <img src="https://github.com/Ledicat/Tafe17S201/raw/gh-pages/images/screenshots/shoppingList.PNG" align="left" width="450"></a></p>
