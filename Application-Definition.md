@@ -1,4 +1,4 @@
-**Start Finance** is a Universal Windows Platform application written using XAML and C#. It has been created to assist in the trackign finance and personal information. 
+**Start Finance** is a Universal Windows Platform application written using XAML and C#. It has been created to assist in the tracking of financial and personal information. 
 
 It utilises the following libraries:
 * [SWLite.Net-PCL Library](https://github.com/oysteinkrog/SQLite.Net-PCL)
