@@ -3,7 +3,7 @@
 **Features:** A form which allows the user to create, edit and remove a list of contact details for themselves and others.
 
 
-<a href="https://github.com/Ledicat/Tafe17S201/blob/gh-pages/images/screenshots/personalDetails.PNG"><img src="https://github.com/Ledicat/Tafe17S201/blob/gh-pages/images/screenshots/personalDetails.PNG" align="left" width="450" ></a>
+<a href="https://github.com/Ledicat/Tafe17S201/blob/gh-pages/images/screenshots/contactDetails.PNG"><img src="https://github.com/Ledicat/Tafe17S201/blob/gh-pages/images/screenshots/contactDetails.PNG" align="left" width="450" ></a>
 
 **How To Use:**
 
