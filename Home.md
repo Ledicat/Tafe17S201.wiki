@@ -8,6 +8,6 @@ The functionality of Start Finance is described in more detail [here](https://gi
 
 Extended Features: 
 * [Personal Information Management](https://github.com/Ledicat/Tafe17S201/wiki/Feature:-Personal-Details)
-* [Contact Details Management]()
+* [Contact Details Management](https://github.com/Ledicat/Tafe17S201/wiki/Faeture:-Contact-Details)
 * [Shopping List Management](https://github.com/Ledicat/Tafe17S201/wiki/Feature:-Shopping-List)
 
