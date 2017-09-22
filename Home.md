@@ -1,6 +1,6 @@
 ### Start Finance
 
-Welcome to the Start Finance wiki. 
+Welcome to the [Start Finance](https://ledicat.github.io/Tafe17S201/) wiki. 
 
 Start Finance is an extension of an existing financial management application created by Jijo Bose and distributed by K.T. Lau. The [Tafe17S201](https://github.com/Ledicat/Tafe17S201/wiki/Group-Structure) group has expanded the application to add new features for 5TSD assignment part 1.
 
